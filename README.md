@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0283-move-zeroes](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0283-move-zeroes) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0978-valid-mountain-array](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0978-valid-mountain-array) |
+| [3886-count-number-of-trapezoids-i](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/3886-count-number-of-trapezoids-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0048-rotate-image](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0060-permutation-sequence) |
 | [0070-climbing-stairs](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0070-climbing-stairs) |
+| [3886-count-number-of-trapezoids-i](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/3886-count-number-of-trapezoids-i) |
 ## Memoization
 |  |
 | ------- |
@@ -100,4 +102,9 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0041-first-missing-positive) |
+| [3886-count-number-of-trapezoids-i](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/3886-count-number-of-trapezoids-i) |
+## Geometry
+|  |
+| ------- |
+| [3886-count-number-of-trapezoids-i](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/3886-count-number-of-trapezoids-i) |
 <!---LeetCode Topics End-->
