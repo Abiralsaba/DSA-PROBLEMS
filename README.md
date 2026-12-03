@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0088-merge-sorted-array](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0088-merge-sorted-array) |
 | [0162-find-peak-element](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0162-find-peak-element) |
 | [0283-move-zeroes](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0283-move-zeroes) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0978-valid-mountain-array](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0978-valid-mountain-array) |
 ## Binary Search
 |  |
