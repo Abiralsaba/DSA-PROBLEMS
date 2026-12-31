@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0978-valid-mountain-array](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0978-valid-mountain-array) |
 | [1349-check-if-it-is-a-straight-line](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/1349-check-if-it-is-a-straight-line) |
+| [1496-lucky-numbers-in-a-matrix](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/1496-lucky-numbers-in-a-matrix) |
 | [3325-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/3325-find-the-largest-area-of-square-inside-two-rectangles) |
 | [3886-count-number-of-trapezoids-i](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/3886-count-number-of-trapezoids-i) |
 ## Binary Search
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/0048-rotate-image) |
+| [1496-lucky-numbers-in-a-matrix](https://github.com/Abiralsaba/DSA-PROBLEMS/tree/master/1496-lucky-numbers-in-a-matrix) |
 ## Hash Table
 |  |
 | ------- |
